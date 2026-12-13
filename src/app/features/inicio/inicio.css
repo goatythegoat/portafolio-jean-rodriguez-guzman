@@ -1,0 +1,36 @@
+h1{
+    font-size:4em;
+    text-align:center;
+}
+.menu-navegacion{
+    display:flex;
+    justify-content:center;
+}
+.menu-navegacion a {
+    --px:5px;
+    color: #fcfcfc;
+    padding: 0.375rem 0.75rem;
+    text-decoration: none;
+    font-size: 2rem;
+    margin-left: 0.5rem;
+    /*border-radius: 6px;*/
+    margin: var(--px);
+    border: none;
+    white-space: nowrap;
+    background-color: #1a811a;
+
+    box-shadow:
+    0 calc(var(--px) * -1) 0 0 #fcfcfc,
+    0 var(--px) 0 0 #fcfcfc,            
+    calc(var(--px) * -1) 0 0 0 #fcfcfc,
+    var(--px) 0 0 0 #fcfcfc;           
+    /*border: 1px solid #d6f5cf;*/
+
+    transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.menu-navegacion a.activo,
+.menu-navegacion a:hover {
+    background-color: #942b2b;
+    color: #fcfcfc;
+}
