@@ -1,0 +1,39 @@
+:root{
+    --color-fondo: #2f2d2d;
+    --color-selector: #942b2b;
+}
+
+.barra-ventana {
+    display: flex;
+    background-color: var(--color-fondo);
+    color: #fcfcfc;
+    padding: 15px 20px;
+    justify-content: space-between;
+    align-items: center;
+    /*border-bottom: 1px solid #E2E8F0;*/
+    box-shadow: 0 2px 8px rgba(169, 214, 197, 0.15);
+}
+
+.titulo-sistema {
+    font-weight: 600;
+    font-size: 20px;
+    color: #fcfcfc;
+}
+
+.menu-navegacion a {
+    color: #fcfcfc;
+    padding: 6px 12px;
+    text-decoration: none;
+    font-size: 14px;
+    margin-left: 8px;
+    /*border-radius: 6px;*/
+    border: 1px solid transparent;
+    transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.menu-navegacion a.activo,
+.menu-navegacion a:hover {
+    background-color: #942b2b;
+    color: #fcfcfc;
+    border: 1px solid #c99393;
+}
