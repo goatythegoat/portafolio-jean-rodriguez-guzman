@@ -13,6 +13,37 @@
   font-style: normal;
 }
 
+@keyframes slideUpFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.anim-slide-up {
+  display: block;
+  animation: slideUpFadeIn 3s cubic-bezier(0.22, 1, 0.36, 1) 0.5s both;
+  will-change: transform, opacity;
+}
+
+.anim-scroll-slide-up {
+  animation: slideUpFadeIn 5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 30%;
+}
+
+app-header{
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #000000;
+   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
 body {
   box-sizing: border-box;
   margin: 0;

@@ -3,6 +3,7 @@
     --color-selector: #942b2b;
 }
 
+
 .pixel-box {
   --px: 4px; /* Tamaño de cada "píxel" del borde */
   position: relative;

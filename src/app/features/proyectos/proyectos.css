@@ -24,14 +24,29 @@ h1,h2{
 }
 
 .imagenes{
+
     display:flex;
     flex-direction:row;
-    justify-content:space-between;
+    justify-content:center;
+    flex-wrap: wrap; 
+    
 }
 
-.imagenes img{
-    margin: 0.5rem;
+.imagenes img, video{
+    --px:8px;
+    text-decoration: none;
+    border: none;
+    white-space: nowrap;
+
+    margin: 2rem;
+
+    box-shadow:
+    0 calc(var(--px) * -1) 0 0 #fcfcfc,
+    0 var(--px) 0 0 #fcfcfc,            
+    calc(var(--px) * -1) 0 0 0 #fcfcfc,
+    var(--px) 0 0 0 #fcfcfc;  
 }
+
 .contenido img{
     width: 30rem;
     height: 20rem;

@@ -23,8 +23,18 @@ h1,h2{
 }
 
 .contenido img{
+    --px:8px;
+    text-decoration: none;
+    border: none;
+    white-space: nowrap;
+
+    box-shadow:
+    0 calc(var(--px) * -1) 0 0 #fcfcfc,
+    0 var(--px) 0 0 #fcfcfc,            
+    calc(var(--px) * -1) 0 0 0 #fcfcfc,
+    var(--px) 0 0 0 #fcfcfc;  
+
     width: 400px;
     height: 400px;
-    border-radius: 50%;
-    row-gap: 0.5rem;
+
 }
