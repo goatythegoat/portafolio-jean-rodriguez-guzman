@@ -73,3 +73,27 @@ h1,h2,h3 {
   -moz-osx-font-smoothing: grayscale;
   background-color: #000000;
 }
+
+
+/* ===== RESPONSIVE (global) ===== */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+img,
+video {
+  max-width: 100%;
+}
+
+/* Red de seguridad: evita el scroll horizontal en móvil */
+body {
+  overflow-x: clip;
+}
+
+/* El header sticky tapaba el título al navegar por los enlaces #ancla */
+@media (max-width: 768px) {
+  [id] {
+    scroll-margin-top: 8rem;
+  }
+}

@@ -70,4 +70,18 @@ h2,h1{
     .contenedor {
         margin: 0.5rem;
     }
+    /* En móvil las imágenes saltan de línea y se centran (2 por fila, la 3ª debajo) */
+    .contenido .imagenes {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .contenido .imagenes img {
+        flex: 0 0 auto;
+        width: 8.5rem;
+        height: 8.5rem;
+        max-width: 45%;
+        aspect-ratio: 1 / 1;
+        object-fit: contain;
+        margin: 0.5rem;
+    }
 }
