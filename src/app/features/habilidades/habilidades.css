@@ -34,3 +34,40 @@ h2,h1{
     height: 12rem;
     row-gap: 0.5rem;
 }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    .contenedor {
+        display: block;
+        margin: 1rem;
+    }
+    .contenido {
+        margin: 1rem 0.5rem;
+        min-width: 0;
+    }
+    h1, h2 {
+        text-align: center;
+        padding: 0 1rem;
+        overflow-wrap: anywhere;
+    }
+    /* Las 3 imágenes se reparten el ancho disponible (máx. 12rem cada una) */
+    .imagenes {
+        justify-content: center;
+    }
+    .contenido .imagenes img {
+        flex: 1 1 0;
+        min-width: 0;
+        width: auto;
+        max-width: 12rem;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        object-fit: contain;
+        margin: 0.25rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .contenedor {
+        margin: 0.5rem;
+    }
+}

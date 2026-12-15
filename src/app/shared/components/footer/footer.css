@@ -81,3 +81,18 @@
   color: #b0b0b0;
   font-size: 13px;
 }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  .mega-footer {
+    padding: 32px 5% 24px 5%;
+  }
+  .footer-container {
+    flex-wrap: wrap;
+    gap: 24px;
+    padding-bottom: 24px;
+  }
+  .footer-column li a {
+    overflow-wrap: anywhere;
+  }
+}

@@ -37,3 +37,28 @@ h1,h2,p{
     background-color: #942b2b;
     color: #fcfcfc;
 }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    h1, h2, p {
+        padding: 0 1rem;
+        overflow-wrap: anywhere;
+    }
+    p {
+        display: block;
+    }
+    p br {
+        display: none;
+    }
+    .menu-navegacion {
+        flex-wrap: wrap;
+        gap: 1.25rem;
+        margin-left: 0;
+        padding: 0 1rem;
+    }
+    .menu-navegacion a {
+        font-size: 1.25rem;
+        white-space: normal;
+        text-align: center;
+    }
+}

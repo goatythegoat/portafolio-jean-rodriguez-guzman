@@ -85,3 +85,53 @@ h1,h2{
     background-color: #942b2b;
     color: #fcfcfc;
 }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    .contenedor {
+        display: block;
+        margin: 0.5rem 1rem;
+    }
+    .contenido {
+        margin: 1rem 0.5rem;
+        min-width: 0;
+    }
+    h1, h2, h3, h4, h5, h6, p {
+        margin-left: 1rem;
+        margin-right: 1rem;
+        overflow-wrap: anywhere;
+    }
+    p {
+        display: block;
+        text-align: left;
+    }
+    /* Imágenes y vídeos se ajustan al ancho de la pantalla */
+    .contenido .imagenes img,
+    .contenido .imagenes video {
+        width: calc(100% - 2rem);
+        max-width: 800px;
+        height: auto;
+        margin: 1rem;
+    }
+    .contenido .imagenes img {
+        aspect-ratio: 3 / 2;
+        object-fit: cover;
+    }
+    .contenido .imagenes video {
+        aspect-ratio: 16 / 9;
+    }
+}
+
+@media (max-width: 600px) {
+    .contenedor {
+        margin: 0.25rem 0.5rem;
+    }
+    .menu-navegacion {
+        flex-wrap: wrap;
+    }
+    .menu-navegacion a {
+        font-size: 1.1rem;
+        white-space: normal;
+        text-align: center;
+    }
+}

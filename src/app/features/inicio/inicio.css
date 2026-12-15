@@ -34,3 +34,24 @@ h1{
     background-color: #942b2b;
     color: #fcfcfc;
 }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    h1 {
+        font-size: clamp(1.75rem, 8vw, 4em);
+        padding: 0 1rem;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 600px) {
+    .menu-navegacion {
+        flex-wrap: wrap;
+        padding: 0 1rem;
+    }
+    .menu-navegacion a {
+        font-size: 1.25rem;
+        white-space: normal;
+        text-align: center;
+    }
+}
